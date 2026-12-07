@@ -1,0 +1,40 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="pinGrad" x1="64" y1="24" x2="64" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#ECFDF5" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app badge -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bgGrad)" />
+  <rect x="4.75" y="4.75" width="118.5" height="118.5" rx="27.25" stroke="white" stroke-opacity="0.2" stroke-width="1.5" />
+
+  <!-- Subtle globe & crosshair coordinate arcs -->
+  <circle cx="64" cy="64" r="42" stroke="white" stroke-opacity="0.22" stroke-width="1.75" stroke-dasharray="4 4" />
+  <ellipse cx="64" cy="64" rx="24" ry="42" stroke="white" stroke-opacity="0.16" stroke-width="1.5" />
+  <path d="M22 64H106" stroke="white" stroke-opacity="0.18" stroke-width="1.5" />
+  <path d="M28 46H100" stroke="white" stroke-opacity="0.14" stroke-width="1.25" />
+  <path d="M28 82H100" stroke="white" stroke-opacity="0.14" stroke-width="1.25" />
+
+  <!-- Corner viewfinder brackets -->
+  <path d="M22 36V26C22 23.7909 23.7909 22 26 22H36" stroke="white" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M106 36V26C106 23.7909 104.209 22 102 22H92" stroke="white" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M22 92V102C22 104.209 23.7909 106 26 106H36" stroke="white" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M106 92V102C106 104.209 104.209 106 102 106H92" stroke="white" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Pin shadow -->
+  <ellipse cx="64" cy="100" rx="14" ry="4" fill="#064E3B" fill-opacity="0.32" />
+
+  <!-- Location Pin -->
+  <path
+    d="M64 26C48.536 26 36 38.536 36 54C36 73.8 60.4 94.8 62.2 96.3C63.24 97.17 64.76 97.17 65.8 96.3C67.6 94.8 92 73.8 92 54C92 38.536 79.464 26 64 26Z"
+    fill="url(#pinGrad)"
+  />
+  <circle cx="64" cy="54" r="11" fill="#0F766E" />
+  <circle cx="64" cy="54" r="4.5" fill="#34D399" />
+</svg>
